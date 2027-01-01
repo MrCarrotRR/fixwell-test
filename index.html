@@ -33,15 +33,15 @@ button:focus-visible { outline: 3px solid #ffd25e; }
 </head>
 <body>
 <div id="stage"></div>
-<div id="bar"><b>Fixwell Repair Co.</b><span>Test version, 2027-01-01 9519efc</span><button id="big" type="button">Full screen</button></div>
-<div id="start"><h1>Fixwell Repair Co.</h1><p>Test version, 2027-01-01 9519efc</p><button id="play" type="button">Play</button></div>
+<div id="bar"><b>Fixwell Repair Co.</b><span>Test version, 2027-01-01 04dc94d</span><button id="big" type="button">Full screen</button></div>
+<div id="start"><h1>Fixwell Repair Co.</h1><p>Test version, 2027-01-01 04dc94d</p><button id="play" type="button">Play</button></div>
 <div id="turn"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="6" width="28" height="52" rx="6" fill="#f0803c"/><rect x="22" y="12" width="20" height="38" rx="2" fill="#17302d"/></svg><p>Turn your phone sideways</p></div>
 <script>
 const root = document.documentElement;
 const touch = matchMedia('(hover: none) and (pointer: coarse)').matches;
 const load = () => {
   const f = document.createElement('iframe');
-  f.src = 'play/index.html?v=2027-01-01 9519efc';
+  f.src = 'play/index.html?v=2027-01-01 04dc94d';
   f.title = 'Fixwell Repair Co.';
   f.allow = 'autoplay; fullscreen; gamepad';
   document.getElementById('stage').append(f);
